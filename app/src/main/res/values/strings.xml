@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CloudDeck</string>
+    <string name="accessibility_desc">Overlay kontrol CloudDeck untuk game cloud. Aktifkan untuk menampilkan tombol macro di atas game PC/PS kamu.</string>
+</resources>
