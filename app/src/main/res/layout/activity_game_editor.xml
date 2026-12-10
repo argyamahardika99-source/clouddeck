@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Game"
+            android:textColor="@color/text_dim"
+            android:textSize="11sp"/>
+
+        <EditText
+            android:id="@+id/et_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: God of War"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim"
+            android:inputType="text"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Platform"
+            android:textColor="@color/text_dim"
+            android:textSize="11sp"
+            android:paddingTop="8dp"/>
+
+        <Spinner
+            android:id="@+id/sp_platform"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Package Name"
+            android:textColor="@color/text_dim"
+            android:textSize="11sp"
+            android:paddingTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_package"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="com.limelight"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim"
+            android:inputType="text"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activity Class (opsional)"
+            android:textColor="@color/text_dim"
+            android:textSize="11sp"
+            android:paddingTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_activity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="kosongkan = launcher default"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim"
+            android:inputType="text"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Host IP PC/PS (opsional)"
+            android:textColor="@color/text_dim"
+            android:textSize="11sp"
+            android:paddingTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_host"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="192.168.1.10"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim"
+            android:inputType="textUri"
+            android:paddingBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            android:backgroundTint="@color/accent"
+            android:textColor="@color/bg"/>
+
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Hapus"
+            android:backgroundTint="@color/danger"
+            android:textColor="@color/text"
+            android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>
