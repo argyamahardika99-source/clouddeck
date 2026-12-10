@@ -25,13 +25,8 @@ jobs:
       - name: Build debug APK
         run: ./gradlew assembleDebug --no-daemon
 
-      - name: Cari & Pindahkan APK
-        run: |
-          find . -name "*.apk" -exec cp {} ./CloudDeck.apk \;
-          ls -la CloudDeck.apk
-
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: CloudDeck-APK
-          path: CloudDeck.apk
+          path: "**/*.apk"
